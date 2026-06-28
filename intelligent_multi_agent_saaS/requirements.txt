@@ -1,0 +1,8 @@
+streamlit
+fastapi
+langgraph
+langchain
+chromadb
+sqlalchemy
+pytest
+scikit-learn
